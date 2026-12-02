@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:41:21.544Z",
+ "updated": "2026-12-02T17:55:32.284Z",
  "note": "clips that failed to play in the site player (YouTube onError 2/5/100/101/150/153 or a stalled start); re-check with oEmbed before pruning",
  "clips": [
   {
@@ -310,6 +310,16 @@
     "err-150": 1
    },
    "last": "2026-12-02T04:43:54.676Z",
+   "inCatalog": true
+  },
+  {
+   "clip": "X9cHdegN6DI",
+   "reports": 1,
+   "reporters": 1,
+   "codes": {
+    "err-150": 1
+   },
+   "last": "2026-12-02T17:44:24.312Z",
    "inCatalog": true
   }
  ]
