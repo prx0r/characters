@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:34:57.607Z",
+ "updated": "2026-12-11T19:49:14.718Z",
  "method": "hierarchical Bradley-Terry (MAP), 95% bootstrap CI",
  "collection": "io.github.prx0r.funnier.vote",
  "votes": 0,
@@ -9860,15 +9860,6 @@
     },
     {
      "id": "knkYHcvpk5k",
-     "comic": "Sam Biru",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
-     "id": "kK56b4Vw8jo",
      "comic": "Sam Biru",
      "elo": 1500,
      "lo": null,
@@ -30524,15 +30515,6 @@
     },
     {
      "id": "10cMSIsvOog",
-     "comic": "Sam Biru",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
-     "id": "zByVDU3avlI",
      "comic": "Sam Biru",
      "elo": 1500,
      "lo": null,
@@ -40594,15 +40576,6 @@
      "bouts": 0
     },
     {
-     "id": "kK56b4Vw8jo",
-     "comic": "Sam Biru",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
      "id": "dQIDD7h-iEU",
      "comic": "Tommy Tiernan",
      "elo": 1500,
@@ -61250,15 +61223,6 @@
     },
     {
      "id": "10cMSIsvOog",
-     "comic": "Sam Biru",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
-     "id": "zByVDU3avlI",
      "comic": "Sam Biru",
      "elo": 1500,
      "lo": null,
@@ -71320,15 +71284,6 @@
      "bouts": 0
     },
     {
-     "id": "kK56b4Vw8jo",
-     "comic": "Sam Biru",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
      "id": "dQIDD7h-iEU",
      "comic": "Tommy Tiernan",
      "elo": 1500,
@@ -91976,15 +91931,6 @@
     },
     {
      "id": "10cMSIsvOog",
-     "comic": "Sam Biru",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
-     "id": "zByVDU3avlI",
      "comic": "Sam Biru",
      "elo": 1500,
      "lo": null,
