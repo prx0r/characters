@@ -1133,5 +1133,29 @@
   "published": "2026-12-14",
   "found": "2026-12-14",
   "status": "pending"
+ },
+ {
+  "id": "zt_Fkfkepps",
+  "comic": "Mark Normand",
+  "title": "This Was a Big Deal in the Asian Community",
+  "channel": "mark normand",
+  "kind": "human",
+  "media": "youtube",
+  "format": "vertical",
+  "published": "2026-12-15",
+  "found": "2026-12-15",
+  "status": "pending"
+ },
+ {
+  "id": "X4Q5Zuxvnio",
+  "comic": "Mark Normand",
+  "title": "They have the Fauci Foot Fetish",
+  "channel": "mark normand",
+  "kind": "human",
+  "media": "youtube",
+  "format": "vertical",
+  "published": "2026-12-14",
+  "found": "2026-12-15",
+  "status": "pending"
  }
 ]
