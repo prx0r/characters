@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-19T16:50:15.454Z",
+ "updated": "2026-12-19T17:04:12.446Z",
  "note": "clips that failed to play in the site player (YouTube onError 2/5/100/101/150/153 or a stalled start); re-check with oEmbed before pruning",
  "clips": [
   {
    "clip": "vd8DfFp5ono",
-   "reports": 3,
-   "reporters": 3,
+   "reports": 4,
+   "reporters": 4,
    "codes": {
-    "err-150": 3
+    "err-150": 4
    },
-   "last": "2026-12-18T01:44:17.086Z",
+   "last": "2026-12-19T16:57:51.436Z",
    "inCatalog": true
   },
   {
@@ -340,6 +340,36 @@
     "err-150": 1
    },
    "last": "2026-12-18T01:44:20.233Z",
+   "inCatalog": true
+  },
+  {
+   "clip": "RHG5uUYXJOY",
+   "reports": 1,
+   "reporters": 1,
+   "codes": {
+    "err-150": 1
+   },
+   "last": "2026-12-19T16:57:54.969Z",
+   "inCatalog": true
+  },
+  {
+   "clip": "2Fm2qZE7wnc",
+   "reports": 1,
+   "reporters": 1,
+   "codes": {
+    "err-150": 1
+   },
+   "last": "2026-12-19T16:57:56.034Z",
+   "inCatalog": true
+  },
+  {
+   "clip": "ckkXo5J6fWo",
+   "reports": 1,
+   "reporters": 1,
+   "codes": {
+    "err-150": 1
+   },
+   "last": "2026-12-19T16:57:57.410Z",
    "inCatalog": true
   }
  ]
