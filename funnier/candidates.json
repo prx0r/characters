@@ -1181,5 +1181,29 @@
   "published": "2026-12-17",
   "found": "2026-12-18",
   "status": "pending"
+ },
+ {
+  "id": "G5gbDNt-vfE",
+  "comic": "Jerry Seinfeld",
+  "title": "maybe next year #JerrySeinfeld",
+  "channel": "Netflix Is A Joke",
+  "kind": "human",
+  "media": "youtube",
+  "format": "vertical",
+  "published": "2026-12-18",
+  "found": "2026-12-19",
+  "status": "pending"
+ },
+ {
+  "id": "pp-4bf3dxhM",
+  "comic": "Mark Normand",
+  "title": "Mark Normand is Noticing A lot of Black Strokes !! w/ Kieth Robinson #shorts",
+  "channel": "mark normand",
+  "kind": "human",
+  "media": "youtube",
+  "format": "vertical",
+  "published": "2026-12-18",
+  "found": "2026-12-19",
+  "status": "pending"
  }
 ]
