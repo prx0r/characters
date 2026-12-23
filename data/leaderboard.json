@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:15:35.880Z",
+ "updated": "2026-12-23T10:29:54.979Z",
  "method": "hierarchical Bradley-Terry (MAP), 95% bootstrap CI",
  "collection": "io.github.prx0r.funnier.vote",
  "votes": 0,
@@ -10859,15 +10859,6 @@
     },
     {
      "id": "evBP-e5Oubk",
-     "comic": "Johnny Vegas",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
-     "id": "6LT8BNp5iW4",
      "comic": "Johnny Vegas",
      "elo": 1500,
      "lo": null,
@@ -24675,15 +24666,6 @@
     {
      "id": "nbF4EUf0UsU",
      "comic": "Maple Zuo",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
-     "id": "AbljUgDtjzs",
-     "comic": "Freddie Meredith",
      "elo": 1500,
      "lo": null,
      "hi": null,
@@ -41566,15 +41548,6 @@
      "bouts": 0
     },
     {
-     "id": "6LT8BNp5iW4",
-     "comic": "Johnny Vegas",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
      "id": "cCxgag-Ho10",
      "comic": "Johnny Vegas",
      "elo": 1500,
@@ -55374,15 +55347,6 @@
     {
      "id": "nbF4EUf0UsU",
      "comic": "Maple Zuo",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
-     "id": "AbljUgDtjzs",
-     "comic": "Freddie Meredith",
      "elo": 1500,
      "lo": null,
      "hi": null,
@@ -72265,15 +72229,6 @@
      "bouts": 0
     },
     {
-     "id": "6LT8BNp5iW4",
-     "comic": "Johnny Vegas",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
      "id": "cCxgag-Ho10",
      "comic": "Johnny Vegas",
      "elo": 1500,
@@ -86073,15 +86028,6 @@
     {
      "id": "nbF4EUf0UsU",
      "comic": "Maple Zuo",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
-     "id": "AbljUgDtjzs",
-     "comic": "Freddie Meredith",
      "elo": 1500,
      "lo": null,
      "hi": null,
