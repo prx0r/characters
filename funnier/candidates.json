@@ -1265,5 +1265,17 @@
   "published": "2026-12-27",
   "found": "2026-12-28",
   "status": "pending"
+ },
+ {
+  "id": "q9yIuLvVhLQ",
+  "comic": "Mark Normand",
+  "title": "Dr. Phil Hasn't Fixed Me Yet | Mark Normand on Adam Ray's Dr. Phil Live",
+  "channel": "mark normand",
+  "kind": "human",
+  "media": "youtube",
+  "format": "horizontal",
+  "published": "2026-12-28",
+  "found": "2026-12-29",
+  "status": "pending"
  }
 ]
