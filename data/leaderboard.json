@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:08:34.333Z",
+ "updated": "2026-12-29T11:22:48.365Z",
  "method": "hierarchical Bradley-Terry (MAP), 95% bootstrap CI",
  "collection": "io.github.prx0r.funnier.vote",
  "votes": 0,
@@ -23296,15 +23296,6 @@
      "bouts": 0
     },
     {
-     "id": "LbYPFbTvm5s",
-     "comic": "Rohan Ashar",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
      "id": "2AbfbQn6fbo",
      "comic": "Rohan Ashar",
      "elo": 1500,
@@ -23458,15 +23449,6 @@
      "bouts": 0
     },
     {
-     "id": "WcF5z521cSg",
-     "comic": "Rohan Ashar",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
      "id": "IEO2qdhLgH0",
      "comic": "Rohan Ashar",
      "elo": 1500,
@@ -23485,15 +23467,6 @@
      "bouts": 0
     },
     {
-     "id": "wUVvt0T_N7s",
-     "comic": "Rohan Ashar",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
      "id": "scjMmxDB9ZU",
      "comic": "Rohan Ashar",
      "elo": 1500,
@@ -23504,15 +23477,6 @@
     },
     {
      "id": "TVe5UrC0D4w",
-     "comic": "Rohan Ashar",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
-     "id": "piM2HQuooN0",
      "comic": "Rohan Ashar",
      "elo": 1500,
      "lo": null,
@@ -30271,15 +30235,6 @@
      "bouts": 0
     },
     {
-     "id": "Fh6bnia019U",
-     "comic": "Rohan Ashar",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
      "id": "_-nLbWb_C1E",
      "comic": "Rohan Ashar",
      "elo": 1500,
@@ -30298,15 +30253,6 @@
      "bouts": 0
     },
     {
-     "id": "vUfZfMvJgq4",
-     "comic": "Rohan Ashar",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
      "id": "piAMWBbZFRg",
      "comic": "Rohan Ashar",
      "elo": 1500,
@@ -30317,15 +30263,6 @@
     },
     {
      "id": "cxv12r9_g5s",
-     "comic": "Rohan Ashar",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
-     "id": "R-KbJ7521_8",
      "comic": "Rohan Ashar",
      "elo": 1500,
      "lo": null,
@@ -53977,15 +53914,6 @@
      "bouts": 0
     },
     {
-     "id": "LbYPFbTvm5s",
-     "comic": "Rohan Ashar",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
      "id": "2AbfbQn6fbo",
      "comic": "Rohan Ashar",
      "elo": 1500,
@@ -54139,15 +54067,6 @@
      "bouts": 0
     },
     {
-     "id": "WcF5z521cSg",
-     "comic": "Rohan Ashar",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
      "id": "IEO2qdhLgH0",
      "comic": "Rohan Ashar",
      "elo": 1500,
@@ -54166,15 +54085,6 @@
      "bouts": 0
     },
     {
-     "id": "wUVvt0T_N7s",
-     "comic": "Rohan Ashar",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
      "id": "scjMmxDB9ZU",
      "comic": "Rohan Ashar",
      "elo": 1500,
@@ -54185,15 +54095,6 @@
     },
     {
      "id": "TVe5UrC0D4w",
-     "comic": "Rohan Ashar",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
-     "id": "piM2HQuooN0",
      "comic": "Rohan Ashar",
      "elo": 1500,
      "lo": null,
@@ -60952,15 +60853,6 @@
      "bouts": 0
     },
     {
-     "id": "Fh6bnia019U",
-     "comic": "Rohan Ashar",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
      "id": "_-nLbWb_C1E",
      "comic": "Rohan Ashar",
      "elo": 1500,
@@ -60979,15 +60871,6 @@
      "bouts": 0
     },
     {
-     "id": "vUfZfMvJgq4",
-     "comic": "Rohan Ashar",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
      "id": "piAMWBbZFRg",
      "comic": "Rohan Ashar",
      "elo": 1500,
@@ -60998,15 +60881,6 @@
     },
     {
      "id": "cxv12r9_g5s",
-     "comic": "Rohan Ashar",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
-     "id": "R-KbJ7521_8",
      "comic": "Rohan Ashar",
      "elo": 1500,
      "lo": null,
@@ -84658,15 +84532,6 @@
      "bouts": 0
     },
     {
-     "id": "LbYPFbTvm5s",
-     "comic": "Rohan Ashar",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
      "id": "2AbfbQn6fbo",
      "comic": "Rohan Ashar",
      "elo": 1500,
@@ -84820,15 +84685,6 @@
      "bouts": 0
     },
     {
-     "id": "WcF5z521cSg",
-     "comic": "Rohan Ashar",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
      "id": "IEO2qdhLgH0",
      "comic": "Rohan Ashar",
      "elo": 1500,
@@ -84847,15 +84703,6 @@
      "bouts": 0
     },
     {
-     "id": "wUVvt0T_N7s",
-     "comic": "Rohan Ashar",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
      "id": "scjMmxDB9ZU",
      "comic": "Rohan Ashar",
      "elo": 1500,
@@ -84866,15 +84713,6 @@
     },
     {
      "id": "TVe5UrC0D4w",
-     "comic": "Rohan Ashar",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
-     "id": "piM2HQuooN0",
      "comic": "Rohan Ashar",
      "elo": 1500,
      "lo": null,
@@ -91633,15 +91471,6 @@
      "bouts": 0
     },
     {
-     "id": "Fh6bnia019U",
-     "comic": "Rohan Ashar",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
      "id": "_-nLbWb_C1E",
      "comic": "Rohan Ashar",
      "elo": 1500,
@@ -91660,15 +91489,6 @@
      "bouts": 0
     },
     {
-     "id": "vUfZfMvJgq4",
-     "comic": "Rohan Ashar",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
      "id": "piAMWBbZFRg",
      "comic": "Rohan Ashar",
      "elo": 1500,
@@ -91679,15 +91499,6 @@
     },
     {
      "id": "cxv12r9_g5s",
-     "comic": "Rohan Ashar",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
-     "id": "R-KbJ7521_8",
      "comic": "Rohan Ashar",
      "elo": 1500,
      "lo": null,
