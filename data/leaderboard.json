@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:53:44.891Z",
+ "updated": "2026-12-30T11:07:50.531Z",
  "method": "hierarchical Bradley-Terry (MAP), 95% bootstrap CI",
  "collection": "io.github.prx0r.funnier.vote",
  "votes": 0,
@@ -12929,15 +12929,6 @@
     },
     {
      "id": "Vr-_aW_w5DA",
-     "comic": "Blanche Gardin",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
-     "id": "9h_uESmcSAc",
      "comic": "Blanche Gardin",
      "elo": 1500,
      "lo": null,
@@ -43555,15 +43546,6 @@
      "bouts": 0
     },
     {
-     "id": "9h_uESmcSAc",
-     "comic": "Blanche Gardin",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
      "id": "imCJBqLtuKc",
      "comic": "Blanche Gardin",
      "elo": 1500,
@@ -74165,15 +74147,6 @@
     },
     {
      "id": "Vr-_aW_w5DA",
-     "comic": "Blanche Gardin",
-     "elo": 1500,
-     "lo": null,
-     "hi": null,
-     "wins": 0,
-     "bouts": 0
-    },
-    {
-     "id": "9h_uESmcSAc",
      "comic": "Blanche Gardin",
      "elo": 1500,
      "lo": null,
